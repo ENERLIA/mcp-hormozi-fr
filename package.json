@@ -1,0 +1,21 @@
+{
+	"name": "mcp-hormozi-fr",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Serveur MCP non officiel : les idées d'Alex Hormozi, en français, avec les sources vidéo à la seconde près.",
+	"scripts": {
+		"corpus:telecharger": "sh scripts/telecharger-corpus.sh",
+		"corpus:construire": "bun scripts/construire-corpus.ts",
+		"dev": "bun --watch src/serveur.ts",
+		"start": "bun src/serveur.ts",
+		"test": "bun test",
+		"lint": "biome check .",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.9",
+		"bun-types": "^1.4.5",
+		"typescript": "^7.0.2"
+	}
+}

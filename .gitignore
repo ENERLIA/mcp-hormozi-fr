@@ -1,0 +1,6 @@
+node_modules/
+data/
+corpus-source/
+*.db
+.env*
+.DS_Store
