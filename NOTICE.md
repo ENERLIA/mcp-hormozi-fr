@@ -23,4 +23,5 @@ faire un serveur MCP. Le code de ce dépôt est une écriture originale, en fran
 
 ## Code
 
-Code © 2026 Enerlia. Tous droits réservés, sauf mention contraire.
+Le code de ce dépôt est sous licence MIT (voir [LICENSE](LICENSE)), © 2026 Enerlia.
+Cette licence ne couvre pas le corpus de transcriptions.

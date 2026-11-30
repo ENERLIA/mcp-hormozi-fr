@@ -5,6 +5,8 @@
 	"type": "module",
 	"description": "Serveur MCP non officiel : les idées d'Alex Hormozi, en français, avec les sources vidéo à la seconde près.",
 	"scripts": {
+		"installer": "sh scripts/telecharger-corpus.sh && bun scripts/construire-corpus.ts",
+		"mcp": "bun src/stdio.ts",
 		"corpus:telecharger": "sh scripts/telecharger-corpus.sh",
 		"corpus:construire": "bun scripts/construire-corpus.ts",
 		"dev": "bun --watch src/serveur.ts",
